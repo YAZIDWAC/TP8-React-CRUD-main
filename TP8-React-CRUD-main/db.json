@@ -1,0 +1,32 @@
+{
+  "customers": [
+    {
+      "id": 1,
+      "firstname": "YAZID",
+      "lastname": "ALAOUI",
+      "identityRef": "1",
+      "username": "LKJAA"
+    },
+    {
+      "id": 2,
+      "firstname": "NASSIM",
+      "lastname": "ELHASSOUNI",
+      "identityRef": "2",
+      "username": "SPIDER"
+    },
+    {
+      "id": 3,
+      "firstname": "Ismail",
+      "lastname": "HAIROUT",
+      "identityRef": "3",
+      "username": "AMRABAT"
+    },
+    {
+      "id": 4,
+      "firstname": "Taha",
+      "lastname": "MALLOUK",
+      "identityRef": "4",
+      "username": "SAKURAGU"
+    }
+  ]
+}
